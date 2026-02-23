@@ -1,0 +1,21 @@
+# File data
+*.csv
+*.json
+
+# Jika ingin mengabaikan di folder tertentu
+data/*.csv
+exports/*.json
+
+# Kecualikan file tertentu (tetap dilacak)
+!important-data.csv
+!config.json
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# File dependency
+__pycache__/
+*.pyc
